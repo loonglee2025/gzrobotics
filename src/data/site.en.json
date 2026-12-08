@@ -103,9 +103,9 @@
       "note": "Website source repository — content corrections and improvements via PR"
     },
     "email": {
-      "label": "Email",
-      "url": "",
-      "note": "Domain mailbox pending, e.g. hello@gzrobotics.org"
+      "label": "robot@gzrobotics.org",
+      "url": "mailto:robot@gzrobotics.org",
+      "note": "Single address for community contact, content corrections and partnerships"
     }
   },
   "weeklyDigests": [
